@@ -1,4 +1,9 @@
-📄 Suggested README.md for TESSAR
+# ✨ TESSAR – AI OCR App
+
+[![Deploy to Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/souhil25/TESSAR/main/app.py)
+
+TESSAR is an **AI-powered OCR (Optical Character Recognition) app** built with  
+**EasyOCR (PyTorch)** and **Streamlit**.  
 # ✨ TESSAR – AI OCR App
 
 TESSAR is an **AI-powered OCR (Optical Character Recognition) app** built with  
